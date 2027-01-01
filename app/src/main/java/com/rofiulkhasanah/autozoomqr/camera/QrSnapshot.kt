@@ -12,7 +12,7 @@ import java.nio.ByteBuffer
 /**
  * Cuts the decoded QR out of the frame and warps it into an upright square for the scan box.
  *
- * Reads only the Y plane inside the QR's bounding box into an ALPHA_8 bitmap (ADR-17).
+ * Reads only the Y plane inside the QR's bounding box into an ALPHA_8 bitmap, to keep memory low.
  * Works in analysis coordinates, so it doesn't depend on the preview mapping.
  */
 object QrSnapshot {

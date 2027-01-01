@@ -11,7 +11,7 @@ import kotlin.math.min
 
 /**
  * Mode C auto-zoom. Gets the smoothed QR box and current zoom each frame and decides whether
- * to zoom. Rules in PLAN.md §4.5.
+ * to zoom.
  */
 class AutoZoomController(policy: ZoomPolicy = ZoomPolicy(), private val scheduler: ProgressiveZoomScheduler = ProgressiveZoomScheduler()) {
     var policy: ZoomPolicy = policy

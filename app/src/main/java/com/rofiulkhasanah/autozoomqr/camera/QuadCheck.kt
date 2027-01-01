@@ -6,8 +6,8 @@ import kotlin.math.min
 
 /**
  * Rejects OpenCV `detect()` results that can't be a QR. On a laptop keyboard or text, `detect()` often
- * returns crossed, thin or out-of-frame quads. Treated as "QR seen", they restart the blind zoom (C3)
- * and make Mode C zoom out (V29e log, 2026-12-31: 23 of 25 detections were junk).
+ * returns crossed, thin or out-of-frame quads. Treated as "QR seen", they restart the step zoom
+ * and make Mode C zoom out (in one V29e test, 23 of 25 detections were junk).
  */
 object QuadCheck {
     /** Longest side / shortest side. A QR is square; this leaves room for perspective. */

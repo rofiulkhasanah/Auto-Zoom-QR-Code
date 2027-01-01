@@ -1,6 +1,6 @@
 package com.rofiulkhasanah.autozoomqr.zoomcore
 
-/** Mode C tuning. Defaults from PLAN.md §4.5. Times in nanoseconds, like frame timestamps. */
+/** Mode C tuning. Times in nanoseconds, like frame timestamps. */
 data class ZoomPolicy(
     /** Ideal QR size as a fraction of the preview's short side. */
     val targetRatio: Float = 0.45f,

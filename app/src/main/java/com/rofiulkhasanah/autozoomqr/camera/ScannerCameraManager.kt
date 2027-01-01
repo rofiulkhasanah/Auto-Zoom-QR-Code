@@ -19,7 +19,7 @@ import com.rofiulkhasanah.autozoomqr.R
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
-/** Camera info for the debug panel and docs/benchmark.md. */
+/** Camera info shown in the debug panel. */
 data class CameraFacts(val minZoom: Float, val maxZoom: Float, val hasFlash: Boolean, val cameraSummary: String)
 
 /**

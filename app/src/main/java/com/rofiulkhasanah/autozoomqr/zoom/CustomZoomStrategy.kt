@@ -4,7 +4,7 @@ import com.rofiulkhasanah.autozoomqr.zoomcore.AutoZoomController
 import com.rofiulkhasanah.autozoomqr.zoomcore.ZoomPolicy
 import com.rofiulkhasanah.autozoomqr.zoomcore.model.ZoomDecision
 
-/** Mode C: our own algorithm from `:zoom-core` (position from OpenCV + step zoom C3). */
+/** Mode C: own algorithm from `:zoom-core` (QR position from OpenCV, step zoom while nothing is found). */
 class CustomZoomStrategy(policy: ZoomPolicy) : ZoomStrategy {
     override val mode = ZoomMode.CUSTOM
     private val controller = AutoZoomController(policy)

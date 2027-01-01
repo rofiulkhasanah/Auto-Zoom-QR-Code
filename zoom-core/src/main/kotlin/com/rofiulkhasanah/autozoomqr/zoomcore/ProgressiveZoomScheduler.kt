@@ -4,7 +4,7 @@ import com.rofiulkhasanah.autozoomqr.zoomcore.ZoomPolicy.Companion.MILLIS
 import com.rofiulkhasanah.autozoomqr.zoomcore.ZoomPolicy.Companion.SECONDS
 
 /**
- * C3: step zoom while no QR is detected at all.
+ * Step zoom while no QR is detected at all: a QR that is too small to detect at 1x may show up at 2x or 3x.
  *
  * After the QR was last seen (defaults):
  * ```
