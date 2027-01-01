@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Auto-Zoom QR</string>
+
+    <!-- Permission -->
+    <string name="permission_title">Kamera dibutuhkan untuk scan QR</string>
+    <string name="permission_body">Aplikasi memakai kamera untuk menemukan dan membaca QR code. Gambar tidak disimpan dan tidak dikirim ke mana pun.</string>
+    <string name="permission_allow">Izinkan Kamera</string>
+    <string name="permission_denied_body">Izin kamera ditolak permanen. Buka Pengaturan aplikasi untuk mengizinkannya.</string>
+    <string name="permission_open_settings">Buka Pengaturan</string>
+
+    <!-- Scanner status -->
+    <string name="status_searching">Arahkan kamera ke QR code</string>
+    <string name="status_detected">QR ditemukan</string>
+    <string name="status_zooming">Mendekatkan…</string>
+    <string name="status_success">Berhasil</string>
+    <string name="status_not_found">QR belum ditemukan. Dekatkan kamera atau nyalakan senter.</string>
+    <string name="status_not_found_no_flash">QR belum ditemukan. Dekatkan kamera ke QR.</string>
+    <string name="status_hard_to_read">QR sulit dibaca. Tahan HP lebih stabil, dekatkan, atau nyalakan senter.</string>
+    <string name="status_hard_to_read_no_flash">QR sulit dibaca. Tahan HP lebih stabil atau dekatkan.</string>
+    <string name="status_google_running">Google Scanner sedang terbuka…</string>
+    <string name="hint_left">Arahkan sedikit ke kiri</string>
+    <string name="hint_right">Arahkan sedikit ke kanan</string>
+    <string name="hint_up">Arahkan sedikit ke atas</string>
+    <string name="hint_down">Arahkan sedikit ke bawah</string>
+    <string name="camera_error_title">Kamera tidak bisa dibuka</string>
+    <string name="camera_error_body">Kamera mungkin sedang dipakai aplikasi lain. Tutup aplikasi itu, lalu coba lagi.</string>
+    <string name="retry">Coba lagi</string>
+    <string name="opencv_failed_title">Pemindai tidak bisa berjalan di HP ini</string>
+    <string name="opencv_failed_body">Komponen pendeteksi QR gagal dimuat. Coba pasang ulang aplikasi. Kalau masih gagal, HP ini belum didukung.</string>
+
+    <!-- Controls -->
+    <string name="mode_off">Off</string>
+    <string name="mode_b">B</string>
+    <string name="mode_c">C</string>
+    <string name="mode_a_google">A (Google)</string>
+    <string name="mode_off_chip">Off</string>
+    <string name="mode_b_chip">B · ML Kit</string>
+    <string name="mode_c_chip">C · Sendiri</string>
+    <string name="mode_off_description">Tanpa auto-zoom</string>
+    <string name="mode_b_description">Auto-zoom ML Kit</string>
+    <string name="mode_c_description">Auto-zoom algoritma sendiri</string>
+    <string name="torch">Senter</string>
+    <string name="debug">Debug</string>
+    <string name="zoom_value">%1$.1fx</string>
+    <string name="zoom_slider_description">Zoom manual</string>
+    <string name="google_scanner_button">Bandingkan dengan Google Scanner</string>
+    <string name="google_scanner_failed">Google Scanner belum bisa dibuka. Pastikan ada koneksi internet (modulnya mungkin sedang diunduh), lalu coba lagi sebentar lagi.</string>
+
+    <!-- Result -->
+    <string name="result_type_url">URL</string>
+    <string name="result_type_text">Teks</string>
+    <string name="result_type_wifi">WiFi</string>
+    <string name="result_type_phone">Nomor telepon</string>
+    <string name="result_type_email">Email</string>
+    <string name="result_type_sms">SMS</string>
+    <string name="result_type_contact">Kontak</string>
+    <string name="result_type_geo">Lokasi</string>
+    <string name="result_type_calendar">Acara kalender</string>
+    <string name="result_type_product">Kode produk</string>
+    <string name="result_type_isbn">ISBN (buku)</string>
+    <string name="result_type_driver_license">SIM</string>
+    <string name="result_type_other">Lainnya</string>
+    <string name="result_meta">Mode %1$s · %2$d ms · %3$.1fx · %4$d frame</string>
+    <string name="result_meta_google">Mode %1$s · %2$d ms (termasuk membuka scanner)</string>
+    <string name="result_copy">Salin</string>
+    <string name="result_copied">Tersalin</string>
+    <string name="result_open">Buka</string>
+    <string name="wifi_ssid">Nama WiFi</string>
+    <string name="wifi_security">Keamanan</string>
+    <string name="wifi_password">Password</string>
+    <string name="wifi_open">Terbuka (tanpa password)</string>
+    <string name="wifi_hidden_network">Jaringan tersembunyi</string>
+    <string name="wifi_show">Tampilkan</string>
+    <string name="wifi_hide">Sembunyikan</string>
+    <string name="result_copy_password">Salin password</string>
+    <string name="result_empty">QR ini tidak berisi data.</string>
+    <string name="result_link_insecure">Tidak aman (http)</string>
+    <string name="result_link_blocked">Tautan ini tidak dibuka demi keamanan. Salin jika Anda yakin.</string>
+    <string name="result_open_failed">Tidak ada aplikasi untuk membuka tautan ini</string>
+    <string name="result_scan_again">Scan lagi</string>
+
+    <!-- Debug panel -->
+    <string name="debug_title">Panel debug</string>
+    <string name="debug_zoom">Zoom: %1$.2fx (kamera %2$.2f–%3$.2fx, batas aman %4$.1fx)</string>
+    <string name="debug_camera">Kamera: %1$s · flash: %2$s</string>
+    <string name="debug_frames">FPS: %1$d · frame: %2$d · waktu: %3$d ms</string>
+    <string name="camera_summary">%1$d kamera (belakang %2$d, depan %3$d)</string>
+    <string name="debug_ratio">%1$.2f</string>
+    <string name="clip_label">QR</string>
+    <string name="debug_millis">%1$.1f ms</string>
+    <string name="debug_timing">OpenCV: %1$.1f ms · ML Kit: %2$s</string>
+    <string name="debug_qr_ratio">Rasio QR: %1$s · mode: %2$s</string>
+    <string name="debug_target_ratio">targetRatio: %1$.2f</string>
+    <string name="debug_alpha">α (smoothing): %1$.2f</string>
+    <string name="debug_cooldown">Cooldown: %1$d ms</string>
+    <string name="debug_max_safe_zoom">maxSafeZoom: %1$.1fx</string>
+    <string name="yes">ya</string>
+    <string name="no">tidak</string>
+    <string name="not_available">–</string>
+</resources>
